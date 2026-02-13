@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ordrensaren</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Ordrensaren</h1>
+      <p class="intro">
+        Ladda upp en textfil, klicka på ord och få bort tre lika ord åt gången.
+      </p>
+
+      <section class="controls">
+        <label for="fileInput">Textfil (.txt)</label>
+        <input id="fileInput" type="file" accept=".txt,text/plain" />
+      </section>
+
+      <section class="status">
+        <p id="progressText">Inga ord inlästa ännu.</p>
+        <p id="selectionText">Välj ett ord för att börja.</p>
+      </section>
+
+      <section id="textBoard" class="board" aria-live="polite"></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
